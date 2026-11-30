@@ -2,7 +2,7 @@
 title: Jianyama
 description: 
 published: true
-date: 2026-11-30T11:56:50.897Z
+date: 2026-11-30T12:18:18.826Z
 tags: segredo, boss, morto-vivo
 editor: markdown
 dateCreated: 2026-09-04T18:55:51.120Z
@@ -18,7 +18,7 @@ Em 1750 da Era de Drafeon (ED), [Lazuliel](/individuos/lazuliel) libertou Jianya
 ## Culto de Sangue
 Desde o ritual que o tornou incorpóreo, cultistas de [Bee'rus](/divindades/panteao-das-treze-estrelas/beerus) viram em Jianyama um segundo campeão de Bee'rus, além de [Ih'-Lich](/individuos/ih-lich). Um culto se iniciou em torno de seus experimentos, chamado Culto de Sangue. No entanto, após seu aprisionamento por Lyong Shi, o culto de sangue se dissipou e adormeceu, junto com os conhecimentos da magia de sangue.
 
-Após o retorno de Jianyama, sobre controle de [Fulano](/individuos/fulano) por meio da [Espada do Maligno Mago](/items/espada-do-maligno-mago), [Blufa](/individuos/blufa), bruxa conselheira de Fulano, recebeu contato de Jianyama e iniciou estudos sobre magia de sangue. Ela recebeu a missão de reiniciar o culto de Jianyama, recrutando diversos goblins e acordando o draconato mago de sangue [Jianshi](/individuos/jianshi), que retoma como liderança do culto de Jianyama.
+Após o retorno de Jianyama, sobre controle de [Fulano](/individuos/fulano) por meio da [Espada do Maligno Mago](/items/espada-do-maligno-mago), [Blufa](/individuos/blufa), bruxa conselheira de Fulano, recebeu contato de Jianyama e iniciou estudos sobre magia de sangue. Ela recebeu a missão de reiniciar o culto de Jianyama, recrutando diversos goblins e acordando o draconato mago de sangue [Huan Shigon](/individuos/huan-shigon), que retoma como liderança do culto de Jianyama.
 
 # Informações
 `Data de Nascimento` 200 da Era do Caos
